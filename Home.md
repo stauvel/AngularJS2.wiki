@@ -14,3 +14,4 @@ Include in node package.
 ## Gulp
 
     npm install -g gulp
+    npm install gulp-typescript
